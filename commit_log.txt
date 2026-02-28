@@ -1,3 +1,4 @@
 - Commit 2 (Python Matching Engine): Write the Python script/service that computes similarity scores between candidate profiles and JDs (using TF-IDF or lightweight embeddings).
 - Commit 3 (Go REST API): Build the Go backend utilizing standard libraries or a framework like Gin. Implement endpoints for uploading profiles and fetching ranked matches.
 - Commit 4 (Concurrency Optimization): Implement Go channels and goroutines to process the 5,000+ candidate rankings concurrently, bridging to the Python engine via IPC or gRPC.
+- Commit 5 (Deployment & Polish): Write SQL migrations, Docker-compose the Go API, Python service, and DB, and document the API endpoints.
