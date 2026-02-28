@@ -1,0 +1,1 @@
+- Commit 2 (Python Matching Engine): Write the Python script/service that computes similarity scores between candidate profiles and JDs (using TF-IDF or lightweight embeddings).
